@@ -1,0 +1,6 @@
+{
+  "name": "Guia do Sal Nigeriano",
+  "description": "Página oficial do Guia do Sal Nigeriano com prova social e sistema de notificação ao vivo para vendas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
